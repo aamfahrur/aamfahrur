@@ -75,20 +75,14 @@ class AamFahrur extends Developer {
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=aamfahrur&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" height="180"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aamfahrur&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="180"/>
+<img src="https://github-readme-stats-fast.vercel.app/api?username=aamfahrur&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" height="180"/>
+<img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=aamfahrur&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" height="180"/>
 
 </div>
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=aamfahrur&theme=tokyonight&hide_border=true" width="70%"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=aamfahrur&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=4" width="100%"/>
+<img src="https://streak-stats.demolab.com/?user=aamfahrur&theme=tokyonight&hide_border=true" width="70%"/>
 
 </div>
 
@@ -98,7 +92,7 @@ class AamFahrur extends Developer {
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aamfahrur&theme=tokyo-night&hide_border=true&area=true" width="100%"/>
+<img src="https://ghchart.rshah.org/6E57F7/aamfahrur" alt="Contribution graph" width="100%"/>
 
 </div>
 
