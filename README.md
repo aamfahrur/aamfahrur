@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Aam%20Fahrur&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Mobile%20Developer%20%7C%20Flutter%20%26%20Android&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Aam%20Fahrur&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Mobile%20Developer%20%7C%20Flutter%20%26amp%3B%20Android&descAlignY=55&descSize=18" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6E57F7&center=true&vCenter=true&random=false&width=500&lines=Hi+there!+I'm+Aam+Fahrur+%F0%9F%91%8B;Flutter+%26+Android+Developer+%F0%9F%93%B1;Always+learning+new+things+%F0%9F%8C%B1;Building+cool+mobile+apps+%F0%9F%9A%80" alt="Typing SVG" />
 
