@@ -26,9 +26,23 @@ class AamFahrur extends Developer {
   final String role     = "Mobile Developer";
   final String location = "Indonesia 🇮🇩";
 
+  final List<String> skills = [
+    "Flutter & Dart for cross-platform apps 📱",
+    "Android Native with Kotlin & Java 🤖",
+    "Backend & REST API with PHP / Laravel 🐘",
+    "Realtime features with WebSocket ⚡",
+  ];
+
   final List<String> currentFocus = [
     "Mastering Flutter & Dart 📱",
     "Exploring Android Native 🤖",
+    "Shipping small, focused Flutter samples 🧩",
+  ];
+
+  final List<String> alwaysLearning = [
+    "Performance & smooth animations 🎞️",
+    "Secure data handling 🔐",
+    "Deployment with Docker, Nginx & CI/CD 🐳",
   ];
 
   final String funFact = "I turn coffee ☕ into mobile apps 📲";
@@ -37,6 +51,16 @@ class AamFahrur extends Developer {
   String get contact => "hello@aamfahrur.com";
 }
 ```
+
+### 🔥 What I Do
+
+- 📱 **Mobile** — build cross-platform apps with Flutter and native Android apps with Kotlin & Java
+- 🗄️ **Backend** — design REST APIs and realtime services with PHP / Laravel, PostgreSQL, MySQL, and Redis
+- 🚀 **Deployment** — ship on Linux (Ubuntu) with Docker, Nginx, and CI/CD pipelines
+
+### 💬 Ask Me About
+
+Flutter · Android · Laravel APIs · Clean, maintainable mobile code · Anything that makes apps feel fast ⚡
 
 ---
 
