@@ -8,7 +8,6 @@
 
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-aamfahrur.com-6E57F7?style=for-the-badge&logoColor=white)](https://aamfahrur.com)
 [![Email](https://img.shields.io/badge/📧_Email-hello@aamfahrur.com-EA4335?style=for-the-badge&logoColor=white)](mailto:hello@aamfahrur.com)
-[![IsiKuota](https://img.shields.io/badge/🚀_Project-IsiKuota.com-00C896?style=for-the-badge&logoColor=white)](https://isikuota.com)
 
 <br/>
 
