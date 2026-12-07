@@ -27,7 +27,6 @@ class AamFahrur extends Developer {
   final String location = "Indonesia 🇮🇩";
 
   final List<String> currentFocus = [
-    "Building IsiKuota.com 🔭",
     "Mastering Flutter & Dart 📱",
     "Exploring Android Native 🤖",
   ];
